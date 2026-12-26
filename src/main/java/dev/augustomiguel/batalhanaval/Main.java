@@ -1,7 +1,7 @@
 package dev.augustomiguel.batalhanaval;
 
 public class Main {
-    static void main(String[] args) {
+    public static void main(String[] args) {
 
         char[][] tabuleiro = new char[10][10];
         // System.out.println("Tamanho da tabuleiro: " + tabuleiro.length);
