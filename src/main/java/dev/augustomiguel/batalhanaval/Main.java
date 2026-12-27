@@ -12,6 +12,7 @@ public class Main {
                 tabuleiro[i][j] = '~';
             }
         }
+        Frota.posicionar(tabuleiro);
 
         System.out.print("   ");
         for (int j = 0; j < tabuleiro[0].length; j++) {
